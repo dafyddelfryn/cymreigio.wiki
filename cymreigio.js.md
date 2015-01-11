@@ -1,1 +1,1 @@
-Welcome to the cymreigio wiki!
+Helo, a chroeso i wiki cymreigio.js
